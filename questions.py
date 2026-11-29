@@ -1,9 +1,9 @@
 provas = [
-    {"fase": 1, "nivel": "prova1: Princípio Fundamental", "acertos_necessarios": 1},
-    {"fase": 2, "nivel": "prova2: Permutação Simples", "acertos_necessarios": 2},
-    {"fase": 3, "nivel": "prova3: Combinação Simples", "acertos_necessarios": 2},
-    {"fase": 4, "nivel": "prova4: Arranjo Simples", "acertos_necessarios": 3},
-    {"fase": 5, "nivel": "prova5: Desafio Final (Misto)", "acertos_necessarios": 4},
+    {"fase": 1, "nivel": "Fácil",         "banco": "prova1: Fácil",         "acertos_necessarios": 1},
+    {"fase": 2, "nivel": "Básico",        "banco": "prova2: Básico",        "acertos_necessarios": 2},
+    {"fase": 3, "nivel": "Intermediário", "banco": "prova3: Intermediário", "acertos_necessarios": 2},
+    {"fase": 4, "nivel": "Avançado",      "banco": "prova4: Avançado",      "acertos_necessarios": 3},
+    {"fase": 5, "nivel": "Difícil",       "banco": "prova5: Difícil",       "acertos_necessarios": 4},
 ]
 
 banco_de_questoes = {
