@@ -4,6 +4,7 @@ from questions import
 
 def introducao_jogo():
 
-  print('BEM-VINDO AO ESCAPE ROOM: ANÁLISE COMBINATÓRIA')
-  print('\nresolva os desafios de cada fase para conseguir escapar!')
+  print('BEM-VINDO À SALA DE AULA')
+  print('\nEstá trancado na sala de aula do professor.')
+  print('Para conseguir a chave e ser livre, precisa passar pelas 5 PROVAS!!!')
 
