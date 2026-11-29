@@ -1,5 +1,5 @@
 import random
-from questions import fases, provas 
+from questions import banco_de_questoes, provas 
 
 
 def introducao_jogo():
