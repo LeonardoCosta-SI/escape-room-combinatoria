@@ -99,7 +99,7 @@ elif s.estado == "jogando":
 
     prova = provas[s.fase]
     st.title(f"Fase {prova['fase']}: {prova['nivel']}")
-    st.audio("trilha_exame.mp3", loop=True, autoplay=True)
+    st.audio("trilha_exame.mp3", loop=True, autoplay=False)
     st.progress(s.acertos_total / TOTAL_ACERTOS, text=f"Progresso: {s.acertos_total}/{TOTAL_ACERTOS} acertos")
 
     c1, c2, c3 = st.columns(3)
