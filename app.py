@@ -121,19 +121,21 @@ elif s.estado == "jogando":
         st.rerun()
 
 elif s.estado == "vitoria":
-    st.title("Você escapou!")
-    st.success("Você passou por todas as provas, pegou a chave e está livre!")
+    st.title("Aproveite as férias, você escapou com as respostas da prova!")
+     st.image("vitoria.jpg", use_container_width=True)
+    st.success("Você escolheus as questões que julgou mais fáceis, ajustou a prova e no dia do exame gabaritou!")
     st.write(f"Acertos: {s.acertos_total} | Erros: {s.erros}")
     if st.button("Jogar novamente", type="primary"):
         novo_jogo()
         st.rerun()
 
 elif s.estado == "derrota":
-    st.title("Fim de jogo")
+    st.title("Nada de férias para você, você ficou de exame!")
+    st.image("derrota.jpeg", use_container_width=True)
     if s.get("motivo") == "tempo":
-        st.error("O tempo acabou! Você não conseguiu escapar.")
+        st.error("O tempo do intervalo acabou e você só percebeu quando o professor te chamou pelo nome.")
     else:
-        st.error("Você atingiu o limite de erros! O professor te pegou.")
+        st.error("Você percebeu que não possui conhecimento necessário para responder a quantidade de questões necessárias.")
     st.write(f"Acertos: {s.acertos_total}/{TOTAL_ACERTOS}")
     if st.button("Tentar novamente", type="primary"):
         s.motivo = None
