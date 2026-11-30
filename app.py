@@ -122,7 +122,7 @@ elif s.estado == "jogando":
 
 elif s.estado == "vitoria":
     st.title("Aproveite as férias, você escapou com as respostas da prova!")
-     st.image("vitoria.jpg", use_container_width=True)
+    st.image("vitoria.jpg", use_container_width=True)
     st.success("Você escolheus as questões que julgou mais fáceis, ajustou a prova e no dia do exame gabaritou!")
     st.write(f"Acertos: {s.acertos_total} | Erros: {s.erros}")
     if st.button("Jogar novamente", type="primary"):
