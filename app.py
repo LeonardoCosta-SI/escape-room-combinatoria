@@ -75,12 +75,12 @@ if "estado" not in st.session_state:
 s = st.session_state
 
 if s.estado == "inicio":
-    st.title("Escape Room da Combinatória")
-    st.subheader("A sala de aula do professor")
+    st.title("Escape Room - A Prova Final")
+    st.subheader("Ultimo dia antes da prova")
     st.image("entradaescola.png", use_container_width=True)
     st.write(
-        "Você está trancado na sala de aula do professor. "
-        "Para conseguir a chave e ser livre, precisa passar pelas 5 provas!"
+        "Você tem o tempo do intervalo para ver as questões e alterar a prova. "
+        "Não seja pego, sem uma nota 10 suas ferias já eram!"
     )
     st.write(
         f"Acumule {TOTAL_ACERTOS} acertos no total. "
